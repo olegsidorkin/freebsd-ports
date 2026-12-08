@@ -1,5 +1,3 @@
-share/kservices5/plasma-applet-org.kde.userbase.plasma.luna-ii.desktop
-share/metainfo/org.kde.userbase.plasma.luna-ii.appdata.xml
 share/plasma/plasmoids/org.kde.userbase.plasma.luna-ii/contents/code/lunacalc.js
 share/plasma/plasmoids/org.kde.userbase.plasma.luna-ii/contents/code/phases.js
 share/plasma/plasmoids/org.kde.userbase.plasma.luna-ii/contents/code/shadowcalcs.js
