@@ -9,15 +9,14 @@ COMMENT=	Plasmoid displaying the current moon phase
 
 LICENSE=	GPLv3
 
-USES=		cmake compiler:c++11-lang gettext kde:5 qt:5 tar:xz
+USES=		cmake compiler:c++11-lang gettext kde:6 qt:6 tar:xz localbase
 
 GH_ACCOUNT=	wwjjbb
 GH_PROJECT=	Luna-II
 GH_TAGNAME=	v${DISTVERSION}
 
 USE_GITHUB=	yes
-USE_KDE=	ecm_build plasma-framework
-USE_QT=		buildtools_build qmake_build
+USE_KDE=	ecm plasma-desktop
 
 NO_ARCH=	yes
 

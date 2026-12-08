@@ -1,0 +1,10 @@
+--- CMakeLists.txt.orig	2019-10-13 13:33:31 UTC
++++ CMakeLists.txt
+@@ -5,6 +5,6 @@ set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH} ${ECM_KDE_MOD
+ find_package(ECM 1.4.0 REQUIRED NO_MODULE)
+ set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH} ${ECM_KDE_MODULE_DIR})
+ 
+-find_package(KF5Plasma REQUIRED)
++find_package(Plasma REQUIRED)
+ 
+ plasma_install_package(package org.kde.userbase.plasma.luna-ii)
