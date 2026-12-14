@@ -1,6 +1,6 @@
 https://github.com/google/libphonenumber/pull/3903
 
---- CMakeLists.txt.orig	2026-09-09 10:47:03 UTC
+--- CMakeLists.txt.orig	2026-11-04 12:49:37 UTC
 +++ CMakeLists.txt
 @@ -145,7 +145,7 @@ if (USE_BOOST)
    if (WIN32)
@@ -11,3 +11,12 @@ https://github.com/google/libphonenumber/pull/3903
    if (NOT Boost_FOUND)
      print_error ("Boost Date_Time/System/Thread" "Boost")
    endif ()
+@@ -418,7 +418,7 @@ if (NOT WIN32)
+ endif ()
+ 
+ if (NOT WIN32)
+-  add_definitions ("-Wall -Werror")
++  add_definitions ("-Wall -Werror -Wno-deprecated-declarations")
+ endif ()
+ 
+ include_directories ("src")
